@@ -1,0 +1,39 @@
+<odoo>
+
+    <!-- ======================================== -->
+    <!-- EMPLOYEE GROUP -->
+    <!-- ======================================== -->
+
+    <record id="group_employee" model="res.groups">
+
+        <field name="name">
+            Service Request Employee
+        </field>
+
+    </record>
+
+    <!-- ======================================== -->
+    <!-- TEAM LEAD GROUP -->
+    <!-- ======================================== -->
+
+    <record id="group_team_lead" model="res.groups">
+
+        <field name="name">
+            Service Request Team Lead
+        </field>
+
+    </record>
+
+    <!-- ======================================== -->
+    <!-- MANAGER GROUP -->
+    <!-- ======================================== -->
+
+    <record id="group_manager" model="res.groups">
+
+        <field name="name">
+            Service Request Manager
+        </field>
+
+    </record>
+
+</odoo>

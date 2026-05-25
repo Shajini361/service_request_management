@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_service_request,service.request,model_service_request,,1,1,1,1
+
+
+
+
+
+
+access_employee_service_request,employee.service.request,model_service_request,service_request_management.group_employee,1,1,1,0
+
+access_teamlead_service_request,teamlead.service.request,model_service_request,service_request_management.group_team_lead,1,1,1,0
+
+access_manager_service_request,manager.service.request,model_service_request,service_request_management.group_manager,1,1,1,1
